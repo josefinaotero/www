@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Josefina Otero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo" id="logo">
+                <a href="index.html"><img src="img/logo.png" alt="logo josefina otero"></a>
+            </div>
+            <div class="hamburguesa" id="hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="identidad/index.html">Mi identidad</a></li>
+                <li><a href="proyectos/index.html">Mis proyectos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="presentacion">
+            <img src="img/soyjosefina.png" alt="holasoyjosefina">
+        </div>
+        <div>
+            <section id="identidad">
+                <h1 class="titulo-home">Mi identidad</h1>
+                <ul id="preguntas-identidad">
+                    <li><img src="img/flecha-larga.png" alt="flecha">¿Cuál es mi historia?</li>
+                    <li><img src="img/flecha-larga.png" alt="flecha">¿Qué hago?</li>
+                    <li><img src="img/flecha-larga.png" alt="flecha">¿Qué me gusta?</li>
+                </ul>
+                <a href="/identidad/index.html"><img src="img/flecha-boton.png" alt="flecha boton" class="boton-flecha"></a>
+                <img src="img/computadora.png" alt="computadora" class="identidad-imagen">
+            </section>
+        </div>
+        <div>
+            <section id="proyectos">
+                <h1 class="titulo-home">Mis proyectos</h1>
+                <ul id="boton-proyecto home">
+                    <li>
+                        <h2>Diseño UX/UI</h2><img src="img/bound-home.png" alt="bound" class="img-titulo-proyecto">
+                    </li>
+                    <li>
+                        <h2>Proyectos Audiovisuales</h2><img src="img/stopmotion-home.png" alt="stopmotion" class="img-titulo-proyecto">
+                    </li>
+                    <li>
+                        <h2>Diseño Gráfico</h2><img src="img/afiche-home.png" alt="afiche" class="img-titulo-proyecto">
+                    </li>
+                </ul>
+                <a href="/proyectos/index.html"><img src="img/vermas-boton.png" alt="ver mas" class="boton-vermas"></a>
+            </section>
+        </div>
+        <div id="contacto">
+            <h1 class="titulo-home">Contacto</h1>
+            <p class="descripcion">¿Te interesaría trabajar juntos? ¿Tenés alguna consulta?
+                ¡Hablemos! Completá este formulario y cuanto antes me comunico con vos.</p>
+            <form>
+                <label>
+                    <h2>Nombre y apellido</h2><input type="text" name="nombre y apellido" class="contacto"
+                        placeholder="Ej: Josefina Otero" required>
+                </label>
+                <label>
+                    <h2>E-mail</h2><input type="email" name="e-mail" class="contacto"
+                        placeholder="Ej: josefinadm@gmail.com" required>
+                </label>
+                <label>
+                    <h2>Celular</h2><input type="number" name="celular" class="contacto" placeholder="Ej: 11 5931-2428"
+                        required>
+                </label>
+                <label>
+                    <h2>Consulta</h2><textarea name="consulta" id="consulta"
+                        placeholder="Quisiera consultar por..."></textarea>
+                </label>
+                <button>Enviar</button>
+            </form>
+
+        </div>
+    </main>
+    <footer>
+        <div id="footer">
+            <img src="img/logo.png" alt="logo" class="logo-footer">
+            <ul>
+                <li><img src="img/arroba.png" alt="arroba" class="contacto-footer">josefinadm@gmail.com</li>
+                <li><img src="img/whatsapp.png" alt="whatsapp" class="contacto-footer">11 5931-2428</li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

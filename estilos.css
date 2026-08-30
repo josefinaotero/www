@@ -1,0 +1,326 @@
+/*-----GENERAL-----*/
+:root {
+    --amarillo: #ffd857;
+    --azul-fondo: #3a4180;
+    --negro: #101010;
+    --blanco: #f6f6f6;
+    --fuente: 'Montserrat Alternates', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--fuente);
+}
+
+body {
+    background-image: url(../img/fondo.png);
+    color: var(--blanco);
+}
+
+p {
+    font-size: 1.125rem;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    margin: 2rem 0 1rem 0;
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+/*-----HEADER-----*/
+header {
+    max-width: 100%;
+    margin: 1rem;
+    padding: 1rem 1rem;
+    background-color: var(--azul-fondo);
+    border-radius: 1rem;
+}
+
+.navbar {
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    align-self: flex-start;
+    transition: transform 0.3s ease;
+    max-width: 30%;
+}
+
+
+/*-----MENU HAMBURGUESA-----*/
+.hamburgesa {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburgesa span {
+    width: 28px;
+    height: 3px;
+    background-color: var(--amarillo);
+    border-radius: 2px;
+}
+
+.nav-links {
+    list-style: none;
+
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--blanco);
+    text-align: center;
+
+}
+
+.nav-links li a:hover {
+    max-width: 100%;
+    font-size: 105%;
+    font-weight: 600;
+    color: var(--azul-fondo);
+    background-color: var(--blanco);
+}
+
+/*-----FOOTER-----*/
+#footer {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3rem;
+    max-width: 100%;
+}
+
+.logo-footer {
+    max-width: 60%;
+    margin-bottom: 3rem;
+    align-self: center;
+}
+
+#footer ul li {
+    list-style: none;
+    margin-bottom: 1rem;
+    text-decoration: underline;
+}
+
+img.contacto-footer {
+    max-width: 5%;
+    margin-right: 0.5rem;
+}
+
+/*-------------------------------------------------HOME-------------------------------------------------*/
+/*-----MAIN IDENTIDAD-----*/
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+#identidad {
+    max-width: 100%;
+    margin-bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+#identidad h1 {
+    margin: 2rem 0 1rem 0;
+}
+
+#identidad ul {
+    margin-bottom: 2rem;
+}
+
+#identidad ul li {
+    font-size: 1.125rem;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: 1rem;
+    align-items: baseline;
+    max-width: 100%;
+}
+
+#identidad ul li img {
+    max-width: 60%;
+    height: 80%;
+}
+
+.identidad-imagen {
+    max-width: 100%;
+    margin-top: 2rem;
+}
+
+.boton-flecha {
+    max-width: 20%;
+}
+
+.titulo-home {
+    display: flex;
+}
+
+/*-----MAIN PROYECTOS-----*/
+#proyectos {
+    max-width: 100%;
+    margin-bottom: 5rem;
+}
+
+#proyectos h1 {
+    margin: 2rem 0 1rem 0;
+}
+
+#proyectos ul li {
+    list-style: none;
+    padding: 1rem;
+}
+
+.img-titulo-proyecto {
+    max-width: 100%;
+}
+
+.boton-vermas {
+    max-width: 40%;
+}
+
+/*-----MAIN CONTACTO-----*/
+#contacto .descripcion {
+    margin-bottom: 1rem;
+}
+
+#contacto h2 {
+    margin-bottom: 0;
+    margin-top: 1rem;
+}
+
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+#contacto form label input,
+#contacto textarea {
+    padding: 0.5rem;
+    max-width: 100%;
+}
+
+#contacto form button {
+    margin-top: 1rem;
+    color: var(--azul-fondo);
+    border-radius: 1rem;
+}
+
+#contacto form button:hover {
+    background-color: var(--azul-fondo);
+    color: var(--blanco);
+    font-weight: bolder;
+}
+
+/*-------------------------------------------------IDENTIDAD-------------------------------------------------*/
+/*-----TITULO-----*/
+p.titulo-chico {
+    font-size: 1.125rem;
+    color: var(--amarillo);
+}
+
+h1.titulo {
+    margin: 0.5rem;
+    color: var(--amarillo);
+}
+
+p.descripcion {
+    margin: 0 0 2rem 0.5rem;
+    font-size: 1.125rem;
+}
+
+/*-----IMAGENES-----*/
+.img-carrusel {
+    margin-bottom: 0.8rem;
+}
+
+/*-------------------------------------------------PROYECTOS UX/UI-------------------------------------------------*/
+/*------CATEGORIAS-----*/
+div.categorias ul {
+    display: block;
+    max-width: 100%;
+    margin-bottom: 2rem;
+}
+
+li.clases-proyectos {
+    list-style: none;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: var(--azul-fondo);
+    border-radius: 1rem;
+}
+
+li.clases-proyectos:hover {
+    font-weight: bolder;
+    background-color: var(--blanco);
+}
+
+li.clases-proyectos:hover a {
+    color: var(--azul-fondo);
+}
+
+li.clases-proyectos a {
+    text-decoration: none;
+    color: var(--blanco);
+    padding: 1rem;
+}
+
+/*-----PROYECTOS-----*/
+p.trabajo-descripcion {
+    padding: 1rem;
+    max-width: 100%;
+}
+
+div.trabajo-detalle {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+
+/*------------------------------------*/
+/*------------MEDIA QUERY-------------*/
+/*------------------------------------*/
+
+@media (min-width: 992px) {
+/*------GENERAL-----*/
+body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+}
+
+.logo {
+   max-width: 10%; 
+}
+
+
+
+
+
+
+
+}
